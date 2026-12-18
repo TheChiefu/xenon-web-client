@@ -1,5 +1,3 @@
-![project logo](./assets/logo.png)
-
 ## Description
 Flash is a static web client for connecting to Xenon servers.
 
