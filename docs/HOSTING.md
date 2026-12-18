@@ -16,7 +16,7 @@ request to the server, such as [Caddy](https://caddyserver.com):
 
 ```caddyfile
 example.com {
-    root * /path/to/xenon-web
+    root * /path/to/client
 
     @static path / /index.html /assets/* /*.js /*.png /*.svg /manifest.webmanifest
     handle @static {
