@@ -1,6 +1,6 @@
 {
-  "name": "Xenon Chat",
-  "short_name": "Xenon",
+  "name": "Xenon Web",
+  "short_name": "Xenon Web",
   "description": "Web client for a self-hosted Xenon chat server.",
   "id": "./",
   "start_url": "./",
