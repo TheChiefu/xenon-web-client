@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
+    "build:standalone": "vite build --mode standalone",
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.app.json --compiler-warnings \"a11y_media_has_caption:ignore\" && tsc -p tsconfig.node.json"
   },

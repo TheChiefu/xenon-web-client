@@ -39,6 +39,24 @@ npm run build
 
 The built files are written to `dist`.
 
+## Standalone Build
+
+For running the web client without a web server:
+```bash
+npm run build:standalone
+```
+
+The built files are written to `dist-standalone`. Open `dist-standalone/index.html`
+in a browser directly from disk.
+
+A page opened from disk cannot use push notifications or be added as an app. Its
+origin is `null`, so it can only connect to servers that allow every origin (`"*"`)
+or list `"null"` in `allowed_origins`.
+
+> [!WARNING]
+> Browsers may share storage between all pages opened from disk, so other local HTML
+> files can read the saved login. Only open trusted files from disk while signed in.
+
 ## Development Server
 
 ```bash
